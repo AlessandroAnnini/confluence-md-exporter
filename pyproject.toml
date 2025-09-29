@@ -1,0 +1,53 @@
+[project]
+name = "confluence-md-exporter"
+version = "0.1.0"
+description = "A powerful Python tool to export Confluence pages and folders to clean Markdown format"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Alessandro Annini", email = "alessandro.annini@gmail.com"},
+]
+keywords = ["confluence", "export", "markdown", "documentation", "atlassian"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Documentation",
+    "Topic :: Text Processing :: Markup",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/AlessandroAnnini/confluence-md-exporter"
+Repository = "https://github.com/AlessandroAnnini/confluence-md-exporter"
+Issues = "https://github.com/AlessandroAnnini/confluence-md-exporter/issues"
+
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "html-to-markdown[lxml]>=1.16.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py38"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+ignore = []
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
